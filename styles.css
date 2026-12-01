@@ -144,6 +144,7 @@ a.shot:hover picture { box-shadow: 0 0 28px rgb(61 169 252 / .45); transform: tr
 .demo-logins code { font: 500 .9rem/1.5 "Cascadia Mono", Consolas, ui-monospace, monospace; color: var(--white); }
 .demo-note { margin-top: .6rem; font-size: .85rem; color: var(--white-60); }
 .mini { max-width: 40rem; margin: 0 auto; padding: 1.6rem 1.9rem; text-align: center; }
+.mini + .mini { margin-top: 1.25rem; }
 .mini h3 { font: 600 1.4rem/1.2 var(--display); letter-spacing: .01em; }
 .mini > p:not(.kind) { color: var(--white-80); margin-top: .9rem; }
 .mini .tags { justify-content: center; margin-bottom: 0; }

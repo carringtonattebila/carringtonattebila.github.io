@@ -16,17 +16,17 @@ Then open http://127.0.0.1:8095.
 
 ## Publish free with GitHub Pages
 
-1. On GitHub, create a **public** repository named `carrz72.github.io` (your username + `.github.io`).
+1. On GitHub, create a **public** repository named `carringtonattebila.github.io` (your username + `.github.io`).
 2. From this folder:
    ```powershell
    git init -b main
    git add .
    git commit -m "Portfolio site"
-   git remote add origin https://github.com/carrz72/carrz72.github.io.git
+   git remote add origin https://github.com/carringtonattebila/carringtonattebila.github.io.git
    git push -u origin main
    ```
 3. On GitHub: Settings → Pages → Source: "Deploy from a branch", branch `main`, folder `/ (root)`.
-4. After a minute the site is live at https://carrz72.github.io. Put that link on your CV and LinkedIn.
+4. After a minute the site is live at https://carringtonattebila.github.io. Put that link on your CV and LinkedIn.
 
 ## Updating
 
